@@ -35,25 +35,25 @@ List of `Supplier` objects.
 }]
  ```
 
-List of *Supplier*:
+##### List of *Supplier*:
 
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| foundedOn | string |  | true |  |
-| homePage | string |  | true |  |
-| createdOn | string |  | true |  |
-| createdBy | string |  | true |  |
+| changedBy | string |  | true |  |
 | changedOn | string |  | true |  |
+| countryOfRegistration | string |  | true |  |
+| createdBy | string |  | true |  |
+| createdOn | string |  | true |  |
+| dunsNo | string |  | false |  |
+| foundedOn | string |  | true |  |
+| globalLocationNo | string |  | true |  |
+| homePage | string |  | true |  |
+| legalForm | string |  | true |  |
 | registrationNumber | string |  | true |  |
 | supplierId | string |  | true |  |
-| countryOfRegistration | string |  | true |  |
-| dunsNo | string |  | false |  |
-| changedBy | string |  | true |  |
-| vatRegNo | string |  | false |  |
 | supplierName | string |  | true |  |
-| globalLocationNo | string |  | true |  |
 | taxId | string |  | true |  |
-| legalForm | string |  | true |  |
+| vatRegNo | string |  | false |  |
 
 ---
 #### **POST**:
@@ -83,6 +83,7 @@ Object representing a single supplier item.
 }
  ```
 
+##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -127,6 +128,7 @@ Object representing a single supplier item.
 }
  ```
 
+##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -186,6 +188,7 @@ Object representing a single supplier item.
 }
  ```
 
+##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -232,6 +235,7 @@ Object representing a single supplier item.
 }
  ```
 
+##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -276,6 +280,7 @@ Object representing a single supplier item.
 }
  ```
 
+##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -314,11 +319,10 @@ Get all addresses assigned to the Supplier
 
 ### Response code: 200
 
-#### SupplierAddress (application/json) 
-Object representing all addresses assigned to a given supplier.
+#### SupplierAddressArray (application/json) 
 
 ```
-{
+[{
   "id":"3",
   "salutation":null,
   "name1":null,
@@ -352,8 +356,10 @@ Object representing all addresses assigned to a given supplier.
        "createdOn":"2016-01-29T00:02:03.000Z",
        "changedOn":"2016-02-22T05:30:56.000Z"
     }
-}
+}]
  ```
+
+##### List of *SupplierAddress*:
 
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
@@ -437,6 +443,7 @@ Object representing all addresses assigned to a given supplier.
 }
  ```
 
+##### *SupplierAddress*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | address | object |  | true |  |
@@ -476,11 +483,10 @@ Object representing all addresses assigned to a given supplier.
 
 ### Response code: 200
 
-#### SupplierAddress (application/json) 
-Object representing all addresses assigned to a given supplier.
+#### SupplierAddressArray (application/json) 
 
 ```
-{
+[{
   "id":"3",
   "salutation":null,
   "name1":null,
@@ -514,8 +520,10 @@ Object representing all addresses assigned to a given supplier.
        "createdOn":"2016-01-29T00:02:03.000Z",
        "changedOn":"2016-02-22T05:30:56.000Z"
     }
-}
+}]
  ```
+
+##### List of *SupplierAddress*:
 
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
@@ -575,9 +583,7 @@ Inconsistent data
     * Required: true
 
 #### **POST**:
-Update Supplier to Address association body
-
-### Response code: 200
+Update Supplier to Address association
 
 #### SupplierAddress (application/json) 
 Object representing all addresses assigned to a given supplier.
@@ -619,6 +625,88 @@ Object representing all addresses assigned to a given supplier.
     }
 }
  ```
+
+##### *SupplierAddress*:
+| Name | Type | Description | Required | Pattern |
+|:-----|:----:|:------------|:--------:|--------:|
+| address | object |  | true |  |
+| createdOn | string |  | true |  |
+| createdBy | string |  | true |  |
+| changedOn | string |  | true |  |
+| supplierId | string |  | true |  |
+| addressId | string |  | true |  |
+| salutation | string |  | false |  |
+| changedBy | string |  | true |  |
+| type | string |  | true |  |
+| id | string |  | true |  |
+| name1 | string |  | false |  |
+
+| Name | Type | Description | Required | Pattern |
+|:-----|:----:|:------------|:--------:|--------:|
+| zipCode | string |  | true |  |
+| name2 | string |  | false |  |
+| email | string |  | true |  |
+| createdOn | string |  | true |  |
+| faxNo | string |  | false |  |
+| createdBy | string |  | true |  |
+| changedOn | string |  | true |  |
+| poboxZipCode | string |  | false |  |
+| name3 | string |  | false |  |
+| pobox | string |  | false |  |
+| city | string |  | true |  |
+| addressId | string |  | true |  |
+| salutation | string |  | true |  |
+| changedBy | string |  | true |  |
+| state | string |  | false |  |
+| street | string |  | true |  |
+| phoneNo | string |  | true |  |
+| areaCode | string |  | false |  |
+| countryId | string |  | true |  |
+| name1 | string |  | true |  |
+
+### Response code: 200
+
+#### SupplierAddressArray (application/json) 
+
+```
+[{
+  "id":"3",
+  "salutation":null,
+  "name1":null,
+  "type":"default",
+  "changedBy":"jcadmin",
+  "createdBy":"jcadmin",
+  "createdOn":"2016-02-22T05:30:56.000Z",
+  "changedOn":"2016-02-22T05:30:56.000Z",
+  "supplierId":"hard001",
+  "addressId":"central_office",
+  "address":
+    {
+       "addressId":"central_office",
+       "salutation":"Supplier",
+       "name1":"Central Office",
+       "name2":null,
+       "name3":null,
+       "areaCode":null,
+       "street":"BV Borussia 09 e.V.",
+       "state":null,
+       "pobox":null,
+       "poboxZipCode":null,
+       "email":"jana.pape@jcatalog.com",
+       "zipCode":"220100",
+       "city":"Dortmund",
+       "phoneNo":"+491234512345",
+       "faxNo":null,
+       "countryId":"DE",
+       "changedBy":"jcadmin",
+       "createdBy":"jcadmin",
+       "createdOn":"2016-01-29T00:02:03.000Z",
+       "changedOn":"2016-02-22T05:30:56.000Z"
+    }
+}]
+ ```
+
+##### List of *SupplierAddress*:
 
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
@@ -697,7 +785,7 @@ Get all contacts assigned to the Supplier
 }]
  ```
 
-List of *SupplierConstact*:
+##### List of *SupplierConstact*:
 
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
@@ -746,6 +834,7 @@ Object representing all contacts associated with a given supplier.
 }
  ```
 
+##### *SupplierConstact*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -791,6 +880,7 @@ Object representing all contacts associated with a given supplier.
 }
  ```
 
+##### *SupplierConstact*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -859,6 +949,7 @@ Object representing all contacts associated with a given supplier.
 }
  ```
 
+##### *SupplierConstact*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | foundedOn | string |  | true |  |
@@ -884,6 +975,20 @@ A supplier with the same supplierId but different set of properties already exis
 ---
 #### **DELETE**:
 Delete SupplierContact association
+
+### Response code: 200
+
+#### application/json (application/json) 
+
+##### *application/json*:
+| Name | Type | Description | Required | Pattern |
+|:-----|:----:|:------------|:--------:|--------:|
+
+### Response code: 403
+Operation is not authorized
+
+### Response code: 422
+Inconsistent data
 
 ---
 
