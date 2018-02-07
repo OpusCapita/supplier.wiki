@@ -15,8 +15,8 @@ List of `Supplier` objects.
 | Name | Type | Description | Required | Examples |
 |:-----|:----:|:------------|:--------:|---------:|
 | supplierName | string | Limit the output to the suppliers with name contained passed supplierName. | false | ``` supplierName=hardware ```  |
-| supplierId | string | Limits the output to the passed supplierIds. | false | ``` supplierId=ocadmin,svc_supplier,svc_auth ```  |
-| include | string | Additional, comma separated supplier associations to include. Existing associations are `addresses`, `contacts`, and `bankAccounts`. | false | ``` include=addresses,bankAccounts ```  |
+| supplierId | string | Limits the output to the passed supplierIds. | false | ``` supplierId=admin,foo,bar ```  |
+| include | string | Additional, comma separated supplier associations to include. Existing associations are `addresses`, `contacts`, and `bankAccounts`. | false | ``` include=addresses,contacts ```  |
 
 ### Response code: 200
 
@@ -79,32 +79,26 @@ Object representing a single supplier item.
 
 ```
 {
-  "supplierId": "hard001",
   "supplierName": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
   "cityOfRegistration": "Dortmund",
-  "countryOfRegistration": "Germany",
+  "countryOfRegistration": "DE",
   "taxIdentificationNo": "1234567",
   "vatIdentificationNo": null,
-  "globalLocationNo": "123",
+  "globalLocationNo": "1233457895432",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
-  "createdOn": "2016-02-19T10:45:26.000Z",
-  "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
   "createdBy": "jcadmin",
-  "addresses": [],
-  "contacts": [],
-  "bankAccounts": []
+  "iban": "DE89370400440532000000"
 }
  ```
 
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| supplierId | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | foundedOn | string |  | true |  |
 | legalForm | string |  | true |  |
@@ -116,13 +110,9 @@ Object representing a single supplier item.
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
 | dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
-| createdOn | string |  | true |  |
-| changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
-| contacts | array | List of contacts assigned to supplier. | true |  |
-| addresses | array | List of addresses assigned to supplier. | true |  |
-| bankAccounts | array | List of bank accounts assigned to supplier. | true |  |
+| iban | string | The International Bank Account Number (IBAN). | false |  |
 
 ### Response code: 200
 
@@ -137,10 +127,10 @@ Object representing a single supplier item.
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
   "cityOfRegistration": "Dortmund",
-  "countryOfRegistration": "Germany",
+  "countryOfRegistration": "DE",
   "taxIdentificationNo": "1234567",
   "vatIdentificationNo": null,
-  "globalLocationNo": "123",
+  "globalLocationNo": "123456789123",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
   "createdOn": "2016-02-19T10:45:26.000Z",
@@ -210,10 +200,10 @@ Object representing a single supplier item.
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
   "cityOfRegistration": "Dortmund",
-  "countryOfRegistration": "Germany",
+  "countryOfRegistration": "DE",
   "taxIdentificationNo": "1234567",
   "vatIdentificationNo": null,
-  "globalLocationNo": "123",
+  "globalLocationNo": "123456789123",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
   "createdOn": "2016-02-19T10:45:26.000Z",
@@ -258,32 +248,26 @@ Object representing a single supplier item.
 
 ```
 {
-  "supplierId": "hard001",
   "supplierName": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
   "cityOfRegistration": "Dortmund",
-  "countryOfRegistration": "Germany",
+  "countryOfRegistration": "DE",
   "taxIdentificationNo": "1234567",
   "vatIdentificationNo": null,
-  "globalLocationNo": "123",
+  "globalLocationNo": "1233457895432",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
-  "createdOn": "2016-02-19T10:45:26.000Z",
-  "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
   "createdBy": "jcadmin",
-  "addresses": [],
-  "contacts": [],
-  "bankAccounts": []
+  "iban": "DE89370400440532000000"
 }
  ```
 
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| supplierId | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | foundedOn | string |  | true |  |
 | legalForm | string |  | true |  |
@@ -295,13 +279,9 @@ Object representing a single supplier item.
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
 | dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
-| createdOn | string |  | true |  |
-| changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
-| contacts | array | List of contacts assigned to supplier. | true |  |
-| addresses | array | List of addresses assigned to supplier. | true |  |
-| bankAccounts | array | List of bank accounts assigned to supplier. | true |  |
+| iban | string | The International Bank Account Number (IBAN). | false |  |
 
 ### Response code: 200
 
@@ -316,10 +296,10 @@ Object representing a single supplier item.
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
   "cityOfRegistration": "Dortmund",
-  "countryOfRegistration": "Germany",
+  "countryOfRegistration": "DE",
   "taxIdentificationNo": "1234567",
   "vatIdentificationNo": null,
-  "globalLocationNo": "123",
+  "globalLocationNo": "123456789123",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
   "createdOn": "2016-02-19T10:45:26.000Z",
