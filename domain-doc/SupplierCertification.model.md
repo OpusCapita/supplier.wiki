@@ -15,7 +15,7 @@
 | issuedBy | STRING(50) |  |  | issed by |
 | validFrom | DATE() |  |  | valid from |
 | validTo | DATE() |  |  | valid to |
-| certificationId | STRING(20) | NN, FK |  [#Certification](certification)(certificationId)  | certification id |
+| certificationId | STRING(20) | NN, FK |  [Certification](#certification)(certificationId)  | certification id |
 | createdOn | DATE() | NN |  | created on |
 | createdBy | STRING(60) | NN |  | created by |
 | changedOn | DATE() | NN |  | changed on |
