@@ -14,8 +14,8 @@ List of `Supplier` objects.
 
 | Name | Type | Description | Required | Examples |
 |:-----|:----:|:------------|:--------:|---------:|
-| supplierName | string | Limit the output to the suppliers with name contained passed supplierName. | false | ``` supplierName=hardware ```  |
-| supplierId | string | Limits the output to the passed supplierIds. | false | ``` supplierId=admin,foo,bar ```  |
+| name | string | Limit the output to the suppliers with name contained in passed name. | false | ``` name=hardware ```  |
+| id | string | Limits the output to the passed supplier ids. | false | ``` id=admin,foo,bar ```  |
 | include | string | Additional, comma separated supplier associations to include. Existing associations are `addresses`, `contacts`, and `bankAccounts`. | false | ``` include=addresses,contacts ```  |
 
 ### Response code: 200
@@ -172,13 +172,13 @@ Object representing a single supplier item.
 | bankAccounts | array | List of bank accounts assigned to supplier. | false |  |
 
 ### Response code: 409
-A supplier with the same supplierId but different set of properties already exists.
+A supplier with the same id but different set of properties already exists.
 
 ---
 
-### /suppliers/{supplierId}
+### /suppliers/{id}
 
-* **supplierId**: Identifier of a supplier.
+* **id**: Identifier of a supplier.
     * Type: string
     
     * Required: true
