@@ -9,8 +9,10 @@ Supplier - organization that provides Products to buyers.
 
 | Name | Type | Attributes | Key Target | Description |
 |------|:----:|:----------:|:----------:|------------:|
-| supplierId | STRING(30) | PK, NN |  | Unique identifier |
-| supplierName | STRING(100) | NN |  |  |
+| id | STRING(30) | PK, NN |  | Unique identifier |
+| supplierId | VIRTUAL() |  |  |  |
+| name | STRING(100) | NN |  |  |
+| supplierName | VIRTUAL() |  |  |  |
 | foundedOn | DATE() |  |  |  |
 | legalForm | STRING(250) |  |  |  |
 | commercialRegisterNo | STRING(250) |  |  |  |

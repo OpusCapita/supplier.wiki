@@ -24,8 +24,8 @@ List of `Supplier` objects.
 
 ```
 [{
-  "supplierId": "hard001",
-  "supplierName": "jCatalog",
+  "id": "hard001",
+  "name": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -50,13 +50,13 @@ List of `Supplier` objects.
 
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| addresses | array | List of addresses assigned to supplier. | true |  |
-| bankAccounts | array | List of bank accounts assigned to supplier. | true |  |
+| addresses | array | List of addresses assigned to supplier. | false |  |
+| bankAccounts | array | List of bank accounts assigned to supplier. | false |  |
 | changedBy | string |  | true |  |
 | changedOn | string |  | true |  |
 | cityOfRegistration | string | City where the company is registered. | true |  |
 | commercialRegisterNo | string |  | true |  |
-| contacts | array | List of contacts assigned to supplier. | true |  |
+| contacts | array | List of contacts assigned to supplier. | false |  |
 | countryOfRegistration | string | Country where company is registered. It should country iso code, e.g. DE for Germany. | true |  |
 | createdBy | string |  | true |  |
 | createdOn | string |  | true |  |
@@ -64,9 +64,11 @@ List of `Supplier` objects.
 | foundedOn | string |  | true |  |
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
+| id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | legalForm | string |  | true |  |
-| supplierId | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
-| supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| supplierId | string | Deprecated | false |  |
+| supplierName | string | Deprecated | false |  |
 | taxIdentificationNo | string | A Tax Identification Number or TIN is an identifying number used for tax purposes in the United States. It may be assigned by the Social Security Administration or by the IRS (Internal Revenue Service.) | false |  |
 | vatIdentificationNo | string | A value added tax identification number or VAT identification number (VATIN) is an identifier used in many countries, including the countries of the European Union, for value added tax purposes. VATIN uses a 2 digit prefix to denote country which in most cases is iso 639-1 alpha2 congruent. | false |  |
 
@@ -79,7 +81,7 @@ Object representing a single supplier item.
 
 ```
 {
-  "supplierName": "jCatalog",
+  "name": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -99,7 +101,8 @@ Object representing a single supplier item.
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
 | legalForm | string |  | true |  |
 | commercialRegisterNo | string |  | true |  |
@@ -121,8 +124,8 @@ Object representing a single supplier item.
 
 ```
 {
-  "supplierId": "hard001",
-  "supplierName": "jCatalog",
+  "id": "hard001",
+  "name": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -146,8 +149,10 @@ Object representing a single supplier item.
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| supplierId | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
-| supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
+| supplierId | string | Deprecated | false |  |
+| name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
 | legalForm | string |  | true |  |
 | commercialRegisterNo | string |  | true |  |
@@ -162,9 +167,9 @@ Object representing a single supplier item.
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
-| contacts | array | List of contacts assigned to supplier. | true |  |
-| addresses | array | List of addresses assigned to supplier. | true |  |
-| bankAccounts | array | List of bank accounts assigned to supplier. | true |  |
+| contacts | array | List of contacts assigned to supplier. | false |  |
+| addresses | array | List of addresses assigned to supplier. | false |  |
+| bankAccounts | array | List of bank accounts assigned to supplier. | false |  |
 
 ### Response code: 409
 A supplier with the same supplierId but different set of properties already exists.
@@ -194,8 +199,8 @@ Object representing a single supplier item.
 
 ```
 {
-  "supplierId": "hard001",
-  "supplierName": "jCatalog",
+  "id": "hard001",
+  "name": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -219,8 +224,10 @@ Object representing a single supplier item.
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| supplierId | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
-| supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
+| supplierId | string | Deprecated | false |  |
+| name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
 | legalForm | string |  | true |  |
 | commercialRegisterNo | string |  | true |  |
@@ -235,9 +242,9 @@ Object representing a single supplier item.
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
-| contacts | array | List of contacts assigned to supplier. | true |  |
-| addresses | array | List of addresses assigned to supplier. | true |  |
-| bankAccounts | array | List of bank accounts assigned to supplier. | true |  |
+| contacts | array | List of contacts assigned to supplier. | false |  |
+| addresses | array | List of addresses assigned to supplier. | false |  |
+| bankAccounts | array | List of bank accounts assigned to supplier. | false |  |
 
 ---
 #### **PUT**:
@@ -248,7 +255,7 @@ Object representing a single supplier item.
 
 ```
 {
-  "supplierName": "jCatalog",
+  "name": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -268,7 +275,8 @@ Object representing a single supplier item.
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
 | legalForm | string |  | true |  |
 | commercialRegisterNo | string |  | true |  |
@@ -290,8 +298,8 @@ Object representing a single supplier item.
 
 ```
 {
-  "supplierId": "hard001",
-  "supplierName": "jCatalog",
+  "id": "hard001",
+  "name": "jCatalog",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -315,8 +323,10 @@ Object representing a single supplier item.
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
-| supplierId | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
-| supplierName | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
+| supplierId | string | Deprecated | false |  |
+| name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
 | legalForm | string |  | true |  |
 | commercialRegisterNo | string |  | true |  |
@@ -331,9 +341,9 @@ Object representing a single supplier item.
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
-| contacts | array | List of contacts assigned to supplier. | true |  |
-| addresses | array | List of addresses assigned to supplier. | true |  |
-| bankAccounts | array | List of bank accounts assigned to supplier. | true |  |
+| contacts | array | List of contacts assigned to supplier. | false |  |
+| addresses | array | List of addresses assigned to supplier. | false |  |
+| bankAccounts | array | List of bank accounts assigned to supplier. | false |  |
 
 ### Response code: 403
 Operation is not authorized
