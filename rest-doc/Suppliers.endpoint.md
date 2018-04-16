@@ -60,7 +60,8 @@ List of `Supplier` objects.
 | countryOfRegistration | string | Country where company is registered. It should country iso code, e.g. DE for Germany. | true |  |
 | createdBy | string |  | true |  |
 | createdOn | string |  | true |  |
-| dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
+| dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
 | foundedOn | string |  | true |  |
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
@@ -92,6 +93,7 @@ Object representing a single supplier item.
   "globalLocationNo": "1233457895432",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
+  "currencyId": "EUR",
   "changedBy": "jcadmin",
   "createdBy": "jcadmin",
   "iban": "DE89370400440532000000"
@@ -113,6 +115,7 @@ Object representing a single supplier item.
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
 | dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
 | iban | string | The International Bank Account Number (IBAN). | false |  |
@@ -136,6 +139,7 @@ Object representing a single supplier item.
   "globalLocationNo": "123456789123",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
+  "currencyId": "EUR",
   "createdOn": "2016-02-19T10:45:26.000Z",
   "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
@@ -162,7 +166,8 @@ Object representing a single supplier item.
 | vatIdentificationNo | string | A value added tax identification number or VAT identification number (VATIN) is an identifier used in many countries, including the countries of the European Union, for value added tax purposes. VATIN uses a 2 digit prefix to denote country which in most cases is iso 639-1 alpha2 congruent. | false |  |
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
-| dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
 | createdOn | string |  | true |  |
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -211,6 +216,7 @@ Object representing a single supplier item.
   "globalLocationNo": "123456789123",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
+  "currencyId": "EUR",
   "createdOn": "2016-02-19T10:45:26.000Z",
   "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
@@ -237,7 +243,8 @@ Object representing a single supplier item.
 | vatIdentificationNo | string | A value added tax identification number or VAT identification number (VATIN) is an identifier used in many countries, including the countries of the European Union, for value added tax purposes. VATIN uses a 2 digit prefix to denote country which in most cases is iso 639-1 alpha2 congruent. | false |  |
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
-| dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
 | createdOn | string |  | true |  |
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -266,6 +273,7 @@ Object representing a single supplier item.
   "globalLocationNo": "1233457895432",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
+  "currencyId": "EUR",
   "changedBy": "jcadmin",
   "createdBy": "jcadmin",
   "iban": "DE89370400440532000000"
@@ -287,6 +295,7 @@ Object representing a single supplier item.
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
 | dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
 | iban | string | The International Bank Account Number (IBAN). | false |  |
@@ -310,6 +319,7 @@ Object representing a single supplier item.
   "globalLocationNo": "123456789123",
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
+  "currencyId": "EUR",
   "createdOn": "2016-02-19T10:45:26.000Z",
   "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
@@ -336,7 +346,8 @@ Object representing a single supplier item.
 | vatIdentificationNo | string | A value added tax identification number or VAT identification number (VATIN) is an identifier used in many countries, including the countries of the European Union, for value added tax purposes. VATIN uses a 2 digit prefix to denote country which in most cases is iso 639-1 alpha2 congruent. | false |  |
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
 | homePage | string | Company homepage url. | true |  |
-| dunsNo | string | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
+| currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
 | createdOn | string |  | true |  |
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
