@@ -26,6 +26,8 @@ List of `Supplier` objects.
 [{
   "id": "hard001",
   "name": "jCatalog",
+  "parentId": "hwi",
+  "hierarchyId": "car001|hwi",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -64,10 +66,12 @@ List of `Supplier` objects.
 | dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
 | foundedOn | string |  | true |  |
 | globalLocationNo | string | Global Location Number as given out by GS1 member organizations. First three digits is country code e.g. 400 - Germany | true |  |
+| hierarchyId | string | Reflects the position of Supplier in hierarchy. | false |  |
 | homePage | string | Company homepage url. | true |  |
 | id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | legalForm | string |  | true |  |
 | name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
+| parentId | string | Parent supplier id of supplier. | false |  |
 | supplierId | string | Deprecated | false |  |
 | supplierName | string | Deprecated | false |  |
 | taxIdentificationNo | string | A Tax Identification Number or TIN is an identifying number used for tax purposes in the United States. It may be assigned by the Social Security Administration or by the IRS (Internal Revenue Service.) | false |  |
@@ -83,6 +87,7 @@ Object representing a single supplier item.
 ```
 {
   "name": "jCatalog",
+  "parentId": "hwi",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -103,6 +108,7 @@ Object representing a single supplier item.
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| parentId | string | Parent supplier id of supplier. | false |  |
 | name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
@@ -129,6 +135,8 @@ Object representing a single supplier item.
 {
   "id": "hard001",
   "name": "jCatalog",
+  "parentId": "hwi",
+  "hierarchyId": "car001|hwi",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -155,6 +163,8 @@ Object representing a single supplier item.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | supplierId | string | Deprecated | false |  |
+| parentId | string | Parent supplier id of supplier. | false |  |
+| hierarchyId | string | Reflects the position of Supplier in hierarchy. | false |  |
 | name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
@@ -206,6 +216,8 @@ Object representing a single supplier item.
 {
   "id": "hard001",
   "name": "jCatalog",
+  "parentId": "hwi",
+  "hierarchyId": "car001|hwi",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -232,6 +244,8 @@ Object representing a single supplier item.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | supplierId | string | Deprecated | false |  |
+| parentId | string | Parent supplier id of supplier. | false |  |
+| hierarchyId | string | Reflects the position of Supplier in hierarchy. | false |  |
 | name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
@@ -263,6 +277,7 @@ Object representing a single supplier item.
 ```
 {
   "name": "jCatalog",
+  "parentId": "hwi",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -283,6 +298,7 @@ Object representing a single supplier item.
 ##### *Supplier*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| parentId | string | Parent supplier id of supplier. | false |  |
 | name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
@@ -309,6 +325,8 @@ Object representing a single supplier item.
 {
   "id": "hard001",
   "name": "jCatalog",
+  "parentId": "hwi",
+  "hierarchyId": "car001|hwi",
   "foundedOn": "2015-10-04T22:00:00.000Z",
   "legalForm": "KG",
   "commercialRegisterNo": "MI651355",
@@ -335,6 +353,8 @@ Object representing a single supplier item.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | supplierId | string | Deprecated | false |  |
+| parentId | string | Parent supplier id of supplier. | false |  |
+| hierarchyId | string | Reflects the position of Supplier in hierarchy. | false |  |
 | name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | supplierName | string | Deprecated | false |  |
 | foundedOn | string |  | true |  |
