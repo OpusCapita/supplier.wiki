@@ -17,6 +17,9 @@ Supplier bank account.
 | bankCountryKey | STRING(2) |  |  | The bank's country as in ISO 3166-1 alpha2 |
 | bankCode | STRING(12) |  |  |  |
 | bankName | STRING(50) |  |  |  |
+| bankgiro | STRING(30) |  |  | Number which is part of Swedish bank account details |
+| plusgiro | STRING(30) |  |  | Number which is part of Swedish bank account details |
+| isrNumber | STRING(9) |  |  | A 9-digit ISR party number under Swiss IBAN |
 | createdOn | DATE() | NN |  |  |
 | createdBy | STRING(60) | NN |  |  |
 | changedOn | DATE() | NN |  |  |
