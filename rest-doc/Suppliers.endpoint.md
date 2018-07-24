@@ -400,14 +400,11 @@ Get all addresses assigned to the Supplier
 
 ```
 [{
-  "addressId":"central_office",
+  "id":"53",
   "supplierId":"hard001",
-  "salutation":"Supplier",
-  "name1":"Central Office",
-  "name2":null,
-  "name3":null,
+  "name":"Central Office",
   "areaCode":null,
-  "street":"BV Borussia 09 e.V.",
+  "street1":"BV Borussia 09 e.V.",
   "state":null,
   "pobox":null,
   "poboxZipCode":null,
@@ -438,10 +435,10 @@ Get all addresses assigned to the Supplier
 | state | string |  | false |  |
 | pobox | string |  | false |  |
 | poboxZipCode | string |  | false |  |
-| email | string |  | true |  |
+| email | string |  | false |  |
 | zipCode | string |  | true |  |
 | city | string |  | true |  |
-| phoneNo | string |  | true |  |
+| phoneNo | string |  | false |  |
 | faxNo | string |  | false |  |
 | countryId | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -458,14 +455,11 @@ Object representing all addresses assigned to a given supplier.
 
 ```
 {
-  "addressId":"central_office",
+  "id":"53",
   "supplierId":"hard001",
-  "salutation":"Supplier",
-  "name1":"Central Office",
-  "name2":null,
-  "name3":null,
+  "name":"Central Office",
   "areaCode":null,
-  "street":"BV Borussia 09 e.V.",
+  "street1":"BV Borussia 09 e.V.",
   "state":null,
   "pobox":null,
   "poboxZipCode":null,
@@ -495,10 +489,10 @@ Object representing all addresses assigned to a given supplier.
 | state | string |  | false |  |
 | pobox | string |  | false |  |
 | poboxZipCode | string |  | false |  |
-| email | string |  | true |  |
+| email | string |  | false |  |
 | zipCode | string |  | true |  |
 | city | string |  | true |  |
-| phoneNo | string |  | true |  |
+| phoneNo | string |  | false |  |
 | faxNo | string |  | false |  |
 | countryId | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -513,14 +507,11 @@ Object representing all addresses assigned to a given supplier.
 
 ```
 {
-  "addressId":"central_office",
+  "id":"53",
   "supplierId":"hard001",
-  "salutation":"Supplier",
-  "name1":"Central Office",
-  "name2":null,
-  "name3":null,
+  "name":"Central Office",
   "areaCode":null,
-  "street":"BV Borussia 09 e.V.",
+  "street1":"BV Borussia 09 e.V.",
   "state":null,
   "pobox":null,
   "poboxZipCode":null,
@@ -550,10 +541,10 @@ Object representing all addresses assigned to a given supplier.
 | state | string |  | false |  |
 | pobox | string |  | false |  |
 | poboxZipCode | string |  | false |  |
-| email | string |  | true |  |
+| email | string |  | false |  |
 | zipCode | string |  | true |  |
 | city | string |  | true |  |
-| phoneNo | string |  | true |  |
+| phoneNo | string |  | false |  |
 | faxNo | string |  | false |  |
 | countryId | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -591,14 +582,11 @@ Object representing all addresses assigned to a given supplier.
 
 ```
 {
-  "addressId":"central_office",
+  "id":"53",
   "supplierId":"hard001",
-  "salutation":"Supplier",
-  "name1":"Central Office",
-  "name2":null,
-  "name3":null,
+  "name":"Central Office",
   "areaCode":null,
-  "street":"BV Borussia 09 e.V.",
+  "street1":"BV Borussia 09 e.V.",
   "state":null,
   "pobox":null,
   "poboxZipCode":null,
@@ -628,10 +616,10 @@ Object representing all addresses assigned to a given supplier.
 | state | string |  | false |  |
 | pobox | string |  | false |  |
 | poboxZipCode | string |  | false |  |
-| email | string |  | true |  |
+| email | string |  | false |  |
 | zipCode | string |  | true |  |
 | city | string |  | true |  |
-| phoneNo | string |  | true |  |
+| phoneNo | string |  | false |  |
 | faxNo | string |  | false |  |
 | countryId | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -648,14 +636,11 @@ Object representing all addresses assigned to a given supplier.
 
 ```
 {
-  "addressId":"central_office",
+  "id":"53",
   "supplierId":"hard001",
-  "salutation":"Supplier",
-  "name1":"Central Office",
-  "name2":null,
-  "name3":null,
+  "name":"Central Office",
   "areaCode":null,
-  "street":"BV Borussia 09 e.V.",
+  "street1":"BV Borussia 09 e.V.",
   "state":null,
   "pobox":null,
   "poboxZipCode":null,
@@ -685,10 +670,10 @@ Object representing all addresses assigned to a given supplier.
 | state | string |  | false |  |
 | pobox | string |  | false |  |
 | poboxZipCode | string |  | false |  |
-| email | string |  | true |  |
+| email | string |  | false |  |
 | zipCode | string |  | true |  |
 | city | string |  | true |  |
-| phoneNo | string |  | true |  |
+| phoneNo | string |  | false |  |
 | faxNo | string |  | false |  |
 | countryId | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -703,14 +688,11 @@ Object representing all addresses assigned to a given supplier.
 
 ```
 {
-  "addressId":"central_office",
+  "id":"53",
   "supplierId":"hard001",
-  "salutation":"Supplier",
-  "name1":"Central Office",
-  "name2":null,
-  "name3":null,
+  "name":"Central Office",
   "areaCode":null,
-  "street":"BV Borussia 09 e.V.",
+  "street1":"BV Borussia 09 e.V.",
   "state":null,
   "pobox":null,
   "poboxZipCode":null,
@@ -740,10 +722,10 @@ Object representing all addresses assigned to a given supplier.
 | state | string |  | false |  |
 | pobox | string |  | false |  |
 | poboxZipCode | string |  | false |  |
-| email | string |  | true |  |
+| email | string |  | false |  |
 | zipCode | string |  | true |  |
 | city | string |  | true |  |
-| phoneNo | string |  | true |  |
+| phoneNo | string |  | false |  |
 | faxNo | string |  | false |  |
 | countryId | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -790,13 +772,14 @@ Get all contacts assigned to the Supplier
 
 ```
 [{
-  "contactId": "Contact (Internal Buyer)",
+  "id": "54",
   "contactType": "Sales",
+  "department":"sales",
   "title": "Mr",
   "firstName": "Max",
   "lastName": "Mustermann",
   "email": "dirk.fischbach@jcatalog.com",
-  "mobile": "0136/456789",
+  "phone": "0136/456789",
   "supplierId": "hard001",
   "createdBy": "john.doe@ncc.com",
   "changedBy": "john.doe@ncc.com"
@@ -813,11 +796,11 @@ Get all contacts assigned to the Supplier
 | contactType | string |  | true |  |
 | firstName | string |  | true |  |
 | lastName | string |  | true |  |
-| email | string |  | true |  |
-| phone | string |  | true |  |
-| mobile | string |  | true |  |
-| department | string |  | true |  |
-| fax | string |  | true |  |
+| email | string |  | false |  |
+| phone | string |  | false |  |
+| mobile | string |  | false |  |
+| department | string |  | false |  |
+| fax | string |  | false |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
 
@@ -825,25 +808,26 @@ Get all contacts assigned to the Supplier
 #### **POST**:
 Insert new Contact association fro Supplier
 
-#### SupplierConstact (application/json) 
+#### SupplierContact (application/json) 
 Object representing all contacts associated with a given supplier.
 
 ```
 {
-  "contactId": "Contact (Internal Buyer)",
+  "id": "54",
   "contactType": "Sales",
+  "department":"sales",
   "title": "Mr",
   "firstName": "Max",
   "lastName": "Mustermann",
   "email": "dirk.fischbach@jcatalog.com",
-  "mobile": "0136/456789",
+  "phone": "0136/456789",
   "supplierId": "hard001",
   "createdBy": "john.doe@ncc.com",
   "changedBy": "john.doe@ncc.com"
 }
  ```
 
-##### *SupplierConstact*:
+##### *SupplierContact*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | id | string |  | true |  |
@@ -852,35 +836,36 @@ Object representing all contacts associated with a given supplier.
 | contactType | string |  | true |  |
 | firstName | string |  | true |  |
 | lastName | string |  | true |  |
-| email | string |  | true |  |
-| phone | string |  | true |  |
-| mobile | string |  | true |  |
-| department | string |  | true |  |
-| fax | string |  | true |  |
+| email | string |  | false |  |
+| phone | string |  | false |  |
+| mobile | string |  | false |  |
+| department | string |  | false |  |
+| fax | string |  | false |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
 
 ### Response code: 200
 
-#### SupplierConstact (application/json) 
+#### SupplierContact (application/json) 
 Object representing all contacts associated with a given supplier.
 
 ```
 {
-  "contactId": "Contact (Internal Buyer)",
+  "id": "54",
   "contactType": "Sales",
+  "department":"sales",
   "title": "Mr",
   "firstName": "Max",
   "lastName": "Mustermann",
   "email": "dirk.fischbach@jcatalog.com",
-  "mobile": "0136/456789",
+  "phone": "0136/456789",
   "supplierId": "hard001",
   "createdBy": "john.doe@ncc.com",
   "changedBy": "john.doe@ncc.com"
 }
  ```
 
-##### *SupplierConstact*:
+##### *SupplierContact*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | id | string |  | true |  |
@@ -889,11 +874,11 @@ Object representing all contacts associated with a given supplier.
 | contactType | string |  | true |  |
 | firstName | string |  | true |  |
 | lastName | string |  | true |  |
-| email | string |  | true |  |
-| phone | string |  | true |  |
-| mobile | string |  | true |  |
-| department | string |  | true |  |
-| fax | string |  | true |  |
+| email | string |  | false |  |
+| phone | string |  | false |  |
+| mobile | string |  | false |  |
+| department | string |  | false |  |
+| fax | string |  | false |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
 
@@ -922,25 +907,26 @@ Get single `SupplierContact` object assigned to the Supplier
 
 ### Response code: 200
 
-#### SupplierConstact (application/json) 
+#### SupplierContact (application/json) 
 Object representing all contacts associated with a given supplier.
 
 ```
 {
-  "contactId": "Contact (Internal Buyer)",
+  "id": "54",
   "contactType": "Sales",
+  "department":"sales",
   "title": "Mr",
   "firstName": "Max",
   "lastName": "Mustermann",
   "email": "dirk.fischbach@jcatalog.com",
-  "mobile": "0136/456789",
+  "phone": "0136/456789",
   "supplierId": "hard001",
   "createdBy": "john.doe@ncc.com",
   "changedBy": "john.doe@ncc.com"
 }
  ```
 
-##### *SupplierConstact*:
+##### *SupplierContact*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | id | string |  | true |  |
@@ -949,11 +935,11 @@ Object representing all contacts associated with a given supplier.
 | contactType | string |  | true |  |
 | firstName | string |  | true |  |
 | lastName | string |  | true |  |
-| email | string |  | true |  |
-| phone | string |  | true |  |
-| mobile | string |  | true |  |
-| department | string |  | true |  |
-| fax | string |  | true |  |
+| email | string |  | false |  |
+| phone | string |  | false |  |
+| mobile | string |  | false |  |
+| department | string |  | false |  |
+| fax | string |  | false |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
 
@@ -963,25 +949,26 @@ Update SupplierContact association body
 
 ### Response code: 200
 
-#### SupplierConstact (application/json) 
+#### SupplierContact (application/json) 
 Object representing all contacts associated with a given supplier.
 
 ```
 {
-  "contactId": "Contact (Internal Buyer)",
+  "id": "54",
   "contactType": "Sales",
+  "department":"sales",
   "title": "Mr",
   "firstName": "Max",
   "lastName": "Mustermann",
   "email": "dirk.fischbach@jcatalog.com",
-  "mobile": "0136/456789",
+  "phone": "0136/456789",
   "supplierId": "hard001",
   "createdBy": "john.doe@ncc.com",
   "changedBy": "john.doe@ncc.com"
 }
  ```
 
-##### *SupplierConstact*:
+##### *SupplierContact*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
 | id | string |  | true |  |
@@ -990,11 +977,11 @@ Object representing all contacts associated with a given supplier.
 | contactType | string |  | true |  |
 | firstName | string |  | true |  |
 | lastName | string |  | true |  |
-| email | string |  | true |  |
-| phone | string |  | true |  |
-| mobile | string |  | true |  |
-| department | string |  | true |  |
-| fax | string |  | true |  |
+| email | string |  | false |  |
+| phone | string |  | false |  |
+| mobile | string |  | false |  |
+| department | string |  | false |  |
+| fax | string |  | false |  |
 | changedBy | string |  | true |  |
 | createdBy | string |  | true |  |
 
@@ -1033,29 +1020,143 @@ Get all bank accounts assigned to the Supplier
 
 ### Response code: 200
 
-#### application/json (application/json) 
+#### SupplierBankAccountArray (application/json) 
 
-##### *application/json*:
+```
+[{
+  "id": 34,
+  "bankIdentificationCode": "DEDSLTJXXXX",
+  "accountNumber": "DE89370400440532013000",
+  "swiftCode": "DEDSLTJXXXX",
+  "bankName": "Deutsche Bank",
+  "bankCode": "423",
+  "extBankControlKey": "35",
+  "bankCountryKey": "DE",
+  "supplierId": "hard001",
+  "isrNumber": "890394876",
+  "bankgiro": "223298",
+  "plusgiro": "232344",
+  "createdOn": "2017-06-16 08:10:42",
+  "changedOn": "2017-06-16 08:10:42",
+  "createdBy": "john.doe@ncc.com",
+  "changedBy": "john.doe@ncc.com"
+}]
+ ```
+
+##### List of *items*:
+
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| id | integer |  | true |  |
+| supplierId | string |  | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
+| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
+| extBankControlKey | string |  | true |  |
+| bankCode | string |  | false |  |
+| bankName | string |  | true |  |
+| isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
+| plusgiro | string | Number which is part of Swedish bank account details. | false |  |
+| bankgiro | string | Number which is part of Swedish bank account details. | false |  |
+| createdBy | string |  | true |  |
+| changedBy | string |  | true |  |
+| createdOn | string |  | true |  |
+| changedOn | string |  | true |  |
 
 ---
 #### **POST**:
 Insert Bank Account to Supplier
 
-#### application/json (application/json) 
+#### SupplierBankAccount (application/json) 
+Object representing all bank accounts assigned to a given supplier.
 
-##### *application/json*:
+```
+{
+  "id": 65,
+  "bankIdentificationCode": "DEDSLTJXXXX",
+  "accountNumber": "DE89370400440532013000",
+  "swiftCode": "DEDSLTJXXXX",
+  "bankName": "Deutsche Bank",
+  "bankCode": "423",
+  "extBankControlKey": "35",
+  "bankCountryKey": "DE",
+  "supplierId": "hard001",
+  "isrNumber": "890394876",
+  "bankgiro": "223298",
+  "plusgiro": "232344",
+  "createdOn": "2017-06-16 08:10:42",
+  "changedOn": "2017-06-16 08:10:42",
+  "createdBy": "john.doe@ncc.com",
+  "changedBy": "john.doe@ncc.com"
+}
+ ```
+
+##### *SupplierBankAccount*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| id | integer |  | true |  |
+| supplierId | string |  | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
+| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
+| extBankControlKey | string |  | true |  |
+| bankCode | string |  | false |  |
+| bankName | string |  | true |  |
+| isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
+| plusgiro | string | Number which is part of Swedish bank account details. | false |  |
+| bankgiro | string | Number which is part of Swedish bank account details. | false |  |
+| createdBy | string |  | true |  |
+| changedBy | string |  | true |  |
+| createdOn | string |  | true |  |
+| changedOn | string |  | true |  |
 
 ### Response code: 200
 
-#### application/json (application/json) 
+#### SupplierBankAccount (application/json) 
+Object representing all bank accounts assigned to a given supplier.
 
-##### *application/json*:
+```
+{
+  "id": 65,
+  "bankIdentificationCode": "DEDSLTJXXXX",
+  "accountNumber": "DE89370400440532013000",
+  "swiftCode": "DEDSLTJXXXX",
+  "bankName": "Deutsche Bank",
+  "bankCode": "423",
+  "extBankControlKey": "35",
+  "bankCountryKey": "DE",
+  "supplierId": "hard001",
+  "isrNumber": "890394876",
+  "bankgiro": "223298",
+  "plusgiro": "232344",
+  "createdOn": "2017-06-16 08:10:42",
+  "changedOn": "2017-06-16 08:10:42",
+  "createdBy": "john.doe@ncc.com",
+  "changedBy": "john.doe@ncc.com"
+}
+ ```
+
+##### *SupplierBankAccount*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| id | integer |  | true |  |
+| supplierId | string |  | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
+| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
+| extBankControlKey | string |  | true |  |
+| bankCode | string |  | false |  |
+| bankName | string |  | true |  |
+| isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
+| plusgiro | string | Number which is part of Swedish bank account details. | false |  |
+| bankgiro | string | Number which is part of Swedish bank account details. | false |  |
+| createdBy | string |  | true |  |
+| changedBy | string |  | true |  |
+| createdOn | string |  | true |  |
+| changedOn | string |  | true |  |
 
 ### Response code: 403
 Operation is not authorized
@@ -1082,29 +1183,143 @@ Get single `SupplierBankAccount` object assigned to the Supplier
 
 ### Response code: 200
 
-#### application/json (application/json) 
+#### SupplierBankAccount (application/json) 
+Object representing all bank accounts assigned to a given supplier.
 
-##### *application/json*:
+```
+{
+  "id": 65,
+  "bankIdentificationCode": "DEDSLTJXXXX",
+  "accountNumber": "DE89370400440532013000",
+  "swiftCode": "DEDSLTJXXXX",
+  "bankName": "Deutsche Bank",
+  "bankCode": "423",
+  "extBankControlKey": "35",
+  "bankCountryKey": "DE",
+  "supplierId": "hard001",
+  "isrNumber": "890394876",
+  "bankgiro": "223298",
+  "plusgiro": "232344",
+  "createdOn": "2017-06-16 08:10:42",
+  "changedOn": "2017-06-16 08:10:42",
+  "createdBy": "john.doe@ncc.com",
+  "changedBy": "john.doe@ncc.com"
+}
+ ```
+
+##### *SupplierBankAccount*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| id | integer |  | true |  |
+| supplierId | string |  | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
+| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
+| extBankControlKey | string |  | true |  |
+| bankCode | string |  | false |  |
+| bankName | string |  | true |  |
+| isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
+| plusgiro | string | Number which is part of Swedish bank account details. | false |  |
+| bankgiro | string | Number which is part of Swedish bank account details. | false |  |
+| createdBy | string |  | true |  |
+| changedBy | string |  | true |  |
+| createdOn | string |  | true |  |
+| changedOn | string |  | true |  |
 
 ---
 #### **PUT**:
 Update Supplier to Address association
 
-#### application/json (application/json) 
+#### SupplierBankAccount (application/json) 
+Object representing all bank accounts assigned to a given supplier.
 
-##### *application/json*:
+```
+{
+  "id": 65,
+  "bankIdentificationCode": "DEDSLTJXXXX",
+  "accountNumber": "DE89370400440532013000",
+  "swiftCode": "DEDSLTJXXXX",
+  "bankName": "Deutsche Bank",
+  "bankCode": "423",
+  "extBankControlKey": "35",
+  "bankCountryKey": "DE",
+  "supplierId": "hard001",
+  "isrNumber": "890394876",
+  "bankgiro": "223298",
+  "plusgiro": "232344",
+  "createdOn": "2017-06-16 08:10:42",
+  "changedOn": "2017-06-16 08:10:42",
+  "createdBy": "john.doe@ncc.com",
+  "changedBy": "john.doe@ncc.com"
+}
+ ```
+
+##### *SupplierBankAccount*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| id | integer |  | true |  |
+| supplierId | string |  | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
+| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
+| extBankControlKey | string |  | true |  |
+| bankCode | string |  | false |  |
+| bankName | string |  | true |  |
+| isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
+| plusgiro | string | Number which is part of Swedish bank account details. | false |  |
+| bankgiro | string | Number which is part of Swedish bank account details. | false |  |
+| createdBy | string |  | true |  |
+| changedBy | string |  | true |  |
+| createdOn | string |  | true |  |
+| changedOn | string |  | true |  |
 
 ### Response code: 200
 
-#### application/json (application/json) 
+#### SupplierBankAccount (application/json) 
+Object representing all bank accounts assigned to a given supplier.
 
-##### *application/json*:
+```
+{
+  "id": 65,
+  "bankIdentificationCode": "DEDSLTJXXXX",
+  "accountNumber": "DE89370400440532013000",
+  "swiftCode": "DEDSLTJXXXX",
+  "bankName": "Deutsche Bank",
+  "bankCode": "423",
+  "extBankControlKey": "35",
+  "bankCountryKey": "DE",
+  "supplierId": "hard001",
+  "isrNumber": "890394876",
+  "bankgiro": "223298",
+  "plusgiro": "232344",
+  "createdOn": "2017-06-16 08:10:42",
+  "changedOn": "2017-06-16 08:10:42",
+  "createdBy": "john.doe@ncc.com",
+  "changedBy": "john.doe@ncc.com"
+}
+ ```
+
+##### *SupplierBankAccount*:
 | Name | Type | Description | Required | Pattern |
 |:-----|:----:|:------------|:--------:|--------:|
+| id | integer |  | true |  |
+| supplierId | string |  | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
+| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
+| extBankControlKey | string |  | true |  |
+| bankCode | string |  | false |  |
+| bankName | string |  | true |  |
+| isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
+| plusgiro | string | Number which is part of Swedish bank account details. | false |  |
+| bankgiro | string | Number which is part of Swedish bank account details. | false |  |
+| createdBy | string |  | true |  |
+| changedBy | string |  | true |  |
+| createdOn | string |  | true |  |
+| changedOn | string |  | true |  |
 
 ### Response code: 409
 A supplier with the same supplierId but different set of properties already exists.
