@@ -1,35 +1,28 @@
 # Entities
 
-* [SupplierAddress](#supplieraddress)
+* [SupplierContact](#suppliercontact)
 
-## SupplierAddress
-SupplierAddress - Address information for a supplier.
+## SupplierContact
+SupplierContact - Contact information for a supplier.
 
 ##### Attributes
 
 | Name | Type | Attributes | Key Target | Description |
 |------|:----:|:----------:|:----------:|------------:|
-| id | INTEGER() | PK, AI |  | Unique identifier |
-| supplierId | STRING(50) | NN |  |  |
-| type | STRING(10) | NN, DEFAULT(default) |  |  |
-| name | STRING(100) |  |  |  |
-| street1 | STRING(50) |  |  |  |
-| street2 | STRING(100) |  |  |  |
-| street3 | STRING(100) |  |  |  |
-| zipCode | STRING(10) |  |  |  |
-| city | STRING(50) |  |  |  |
-| poboxZipCode | STRING(10) |  |  |  |
-| pobox | STRING(10) |  |  |  |
-| areaCode | STRING(10) |  |  |  |
-| phoneNo | STRING(50) |  |  |  |
-| faxNo | STRING(50) |  |  |  |
-| email | STRING(1024) |  |  |  |
-| corporateURL | STRING(1024) |  |  |  |
-| numOfEmployees | INTEGER() |  |  |  |
-| countryId | STRING(2) |  |  |  |
-| state | STRING(50) |  |  |  |
+| id | STRING(50) | PK, NN |  | Unique identifier |
+| title | STRING(20) |  |  |  |
+| contactType | STRING(10) |  |  |  |
+| firstName | STRING(100) | NN |  |  |
+| lastName | STRING(100) | NN |  |  |
+| email | STRING(100) | NN |  |  |
+| phone | STRING(20) |  |  |  |
+| mobile | STRING(20) |  |  |  |
+| department | STRING(100) |  |  |  |
+| fax | STRING(20) |  |  |  |
+| supplierId | STRING(30) |  |  |  |
+| isLinkedToUser | BOOLEAN() |  |  |  |
 | changedBy | STRING(60) |  |  |  |
 | createdBy | STRING(60) |  |  |  |
-| createdOn | DATE() |  |  |  |
-| changedOn | DATE() |  |  |  |
+| createdOn | DATE() | NN |  |  |
+| changedOn | DATE() | NN |  |  |
 
