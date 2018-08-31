@@ -11,9 +11,8 @@ Supplier bank account.
 |------|:----:|:----------:|:----------:|------------:|
 | id | INTEGER() | PK, AI |  |  |
 | supplierId | STRING(50) | NN |  |  |
-| accountNumber | STRING(35) | NN |  | The International Bank Account Number (IBAN) |
+| accountNumber | STRING(35) |  |  | The International Bank Account Number (IBAN) |
 | bankIdentificationCode | STRING(15) |  |  | Bank Identifier Code (BIC) |
-| swiftCode | STRING(11) |  |  | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC |
 | bankCountryKey | STRING(2) |  |  | The bank's country as in ISO 3166-1 alpha2 |
 | bankCode | STRING(12) |  |  |  |
 | bankName | STRING(50) |  |  |  |

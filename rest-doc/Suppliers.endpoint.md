@@ -1027,7 +1027,6 @@ Get all bank accounts assigned to the Supplier
   "id": 34,
   "bankIdentificationCode": "DEDSLTJXXXX",
   "accountNumber": "DE89370400440532013000",
-  "swiftCode": "DEDSLTJXXXX",
   "bankName": "Deutsche Bank",
   "bankCode": "423",
   "extBankControlKey": "35",
@@ -1049,11 +1048,10 @@ Get all bank accounts assigned to the Supplier
 |:-----|:----:|:------------|:--------:|--------:|
 | id | integer |  | true |  |
 | supplierId | string |  | true |  |
-| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
-| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
-| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | false |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | false |  |
 | bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
-| extBankControlKey | string |  | true |  |
+| extBankControlKey | string |  | false |  |
 | bankCode | string |  | false |  |
 | bankName | string |  | true |  |
 | isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
@@ -1076,7 +1074,6 @@ Object representing all bank accounts assigned to a given supplier.
   "id": 65,
   "bankIdentificationCode": "DEDSLTJXXXX",
   "accountNumber": "DE89370400440532013000",
-  "swiftCode": "DEDSLTJXXXX",
   "bankName": "Deutsche Bank",
   "bankCode": "423",
   "extBankControlKey": "35",
@@ -1097,11 +1094,10 @@ Object representing all bank accounts assigned to a given supplier.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | integer |  | true |  |
 | supplierId | string |  | true |  |
-| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
-| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
-| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | false |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | false |  |
 | bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
-| extBankControlKey | string |  | true |  |
+| extBankControlKey | string |  | false |  |
 | bankCode | string |  | false |  |
 | bankName | string |  | true |  |
 | isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
@@ -1122,7 +1118,6 @@ Object representing all bank accounts assigned to a given supplier.
   "id": 65,
   "bankIdentificationCode": "DEDSLTJXXXX",
   "accountNumber": "DE89370400440532013000",
-  "swiftCode": "DEDSLTJXXXX",
   "bankName": "Deutsche Bank",
   "bankCode": "423",
   "extBankControlKey": "35",
@@ -1143,11 +1138,10 @@ Object representing all bank accounts assigned to a given supplier.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | integer |  | true |  |
 | supplierId | string |  | true |  |
-| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
-| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
-| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | false |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | false |  |
 | bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
-| extBankControlKey | string |  | true |  |
+| extBankControlKey | string |  | false |  |
 | bankCode | string |  | false |  |
 | bankName | string |  | true |  |
 | isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
@@ -1191,7 +1185,6 @@ Object representing all bank accounts assigned to a given supplier.
   "id": 65,
   "bankIdentificationCode": "DEDSLTJXXXX",
   "accountNumber": "DE89370400440532013000",
-  "swiftCode": "DEDSLTJXXXX",
   "bankName": "Deutsche Bank",
   "bankCode": "423",
   "extBankControlKey": "35",
@@ -1212,11 +1205,10 @@ Object representing all bank accounts assigned to a given supplier.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | integer |  | true |  |
 | supplierId | string |  | true |  |
-| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
-| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
-| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | false |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | false |  |
 | bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
-| extBankControlKey | string |  | true |  |
+| extBankControlKey | string |  | false |  |
 | bankCode | string |  | false |  |
 | bankName | string |  | true |  |
 | isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
@@ -1239,7 +1231,6 @@ Object representing all bank accounts assigned to a given supplier.
   "id": 65,
   "bankIdentificationCode": "DEDSLTJXXXX",
   "accountNumber": "DE89370400440532013000",
-  "swiftCode": "DEDSLTJXXXX",
   "bankName": "Deutsche Bank",
   "bankCode": "423",
   "extBankControlKey": "35",
@@ -1260,11 +1251,10 @@ Object representing all bank accounts assigned to a given supplier.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | integer |  | true |  |
 | supplierId | string |  | true |  |
-| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
-| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
-| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | false |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | false |  |
 | bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
-| extBankControlKey | string |  | true |  |
+| extBankControlKey | string |  | false |  |
 | bankCode | string |  | false |  |
 | bankName | string |  | true |  |
 | isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
@@ -1285,7 +1275,6 @@ Object representing all bank accounts assigned to a given supplier.
   "id": 65,
   "bankIdentificationCode": "DEDSLTJXXXX",
   "accountNumber": "DE89370400440532013000",
-  "swiftCode": "DEDSLTJXXXX",
   "bankName": "Deutsche Bank",
   "bankCode": "423",
   "extBankControlKey": "35",
@@ -1306,11 +1295,10 @@ Object representing all bank accounts assigned to a given supplier.
 |:-----|:----:|:------------|:--------:|--------:|
 | id | integer |  | true |  |
 | supplierId | string |  | true |  |
-| accountNumber | string | The International Bank Account Number (IBAN). | true |  |
-| bankIdentificationCode | string | Bank Identifier Code (BIC). | true |  |
-| swiftCode | string | Society for Worldwide Interbank Financial Telecommunication (SWIFT) Code. Same as BIC | true |  |
+| accountNumber | string | The International Bank Account Number (IBAN). | false |  |
+| bankIdentificationCode | string | Bank Identifier Code (BIC). | false |  |
 | bankCountryKey | string | The bank's country as in ISO 3166-1 alpha2. | true |  |
-| extBankControlKey | string |  | true |  |
+| extBankControlKey | string |  | false |  |
 | bankCode | string |  | false |  |
 | bankName | string |  | true |  |
 | isrNumber | string | A 9-digit ISR party number under Swiss IBAN. | false |  |
