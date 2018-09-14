@@ -18,7 +18,12 @@ Supplier bank account.
 | bankName | STRING(50) |  |  |  |
 | bankgiro | STRING(30) |  |  | Number which is part of Swedish bank account details |
 | plusgiro | STRING(30) |  |  | Number which is part of Swedish bank account details |
-| isrNumber | STRING(9) |  |  | A 9-digit ISR party number under Swiss IBAN |
+| isrNumber | STRING(11) |  |  | A maximum 9-digit ISR party number under Swiss IBAN. Switzerland has special legal banking
+      requirements such as to print ISR Payment Slip from sales Invoices. The ISR Payment Slip is an
+      In-payment Slip with Reference Number (ISR or ESR in Swiss German) to facilitate customer to
+      pay Invoice in Swiss Franc or in Euro in simple manner.
+      References: https://www.six-group.com/interbank-clearing/dam/downloads/en/standardization/iso/swiss-recommendations/archives/swiss-usage-guide.pdf
+      and https://advendio.atlassian.net/wiki/spaces/SO/pages/130195958/6.1.9+Generate+Swiss+ISR+Code+ESR+Code |
 | createdOn | DATE() | NN |  |  |
 | createdBy | STRING(60) | NN |  |  |
 | changedOn | DATE() | NN |  |  |
