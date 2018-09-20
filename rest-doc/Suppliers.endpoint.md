@@ -17,6 +17,9 @@ List of `Supplier` objects.
 | name | string | Limit the output to the suppliers with name contained in passed name. | false | ``` name=hardware ```  |
 | id | string | Limits the output to the passed supplier ids. | false | ``` id=admin,foo,bar ```  |
 | include | string | Additional, comma separated supplier associations to include. Existing associations are `addresses`, `contacts`, and `bankAccounts`. | false | ``` include=addresses,contacts ```  |
+| vatIdentificationNo | string | Limit output to given VAT ID. | false | ``` vatIdentificationNo=DE136752020 ```  |
+| globalLocationNo | string | Limit output to given global location number. | false | ``` globalLocationNo=1245678976543 ```  |
+| electronicAddress | string | Limit output to given electronic address according to ISO6523 codes. See https://www.galaxygw.com/iso6523/ | false | ``` electronicAddress=9930:DE136752020 ```  |
 
 ### Response code: 200
 
