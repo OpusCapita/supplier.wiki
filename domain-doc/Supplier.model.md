@@ -23,11 +23,11 @@ Supplier - organization that provides Products to buyers.
 | currencyId | STRING(3) |  |  | A supplier's default currency as in ISO 4217 ID of currency |
 | taxIdentificationNo | STRING(250) |  |  | A Tax Identification Number or TIN |
 | vatIdentificationNo | STRING(250) |  |  | A value added tax identification number or VAT identification number (VATIN) |
-| globalLocationNo | STRING(250) |  |  |  |
+| globalLocationNo | STRING(250) |  |  | A Global Location Number (GLN) is a unique number that is assigned to locations to enable them to be identified uniquely worldwide. See https://en.wikipedia.org/wiki/Global_Location_Number |
 | homePage | STRING(250) |  |  | Company homepage url |
 | role | STRING(25) | NN |  |  |
 | dunsNo | STRING(250) |  |  | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database |
-| ovtNo | STRING(250) |  |  |  |
+| ovtNo | STRING(250) |  |  | The Finnish Party Identification number (OVT-number) is a 12-17 digit number and it is generated from Business ID. |
 | status | STRING(100) |  |  |  |
 | noVatReason | STRING(500) |  |  |  |
 | rejectionReason | STRING(2000) |  |  |  |
