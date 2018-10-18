@@ -13,7 +13,7 @@ Supplier - organization that provides Products to buyers.
     chars and if required, a number is appended for uniqueness, e.g. OpusCapita Software GmbH -> OpuscapitaSoftwareGmbh |
 | supplierId | `VIRTUAL()` | `-` | Deprecated. Same as id. |
 | parentId | `STRING(30)` | `-` | supplier id of parent company |
-| hierarchyId | `STRING(900)` | `-` | supplier ids of all parent companies in descending order, seperated by special character | |
+| hierarchyId | `STRING(900)` | `-` | supplier ids of all parent companies in descending order, seperated by pipe special character |
 | name | `STRING(100)` | `NN` | Company name |
 | supplierName | `VIRTUAL()` | `-` | Deprecated. Same as name. |
 | foundedOn | `DATE()` | `-` | Date of establishment |
@@ -32,9 +32,9 @@ Supplier - organization that provides Products to buyers.
 | dunsNo | `STRING(250)` | `-` | Duns stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database |
 | ovtNo | `STRING(250)` | `-` | The Finnish Party Identification number (OVT-number) is a 12-17 digit number and it is generated from Business ID. |
 | status | `STRING(100)` | `-` |  |
-| noVatReason | `STRING(500)` | `-` |  |
+| noVatReason | `STRING(500)` | `-` | Reason for not having a VATID |
 | rejectionReason | `STRING(2000)` | `-` |  |
-| subEntityCode | `STRING(30)` | `-` |  |
+| subEntityCode | `STRING(30)` | `-` | Code used to identify child companies. Should be used if the child companies have the same VATID |
 | changedBy | `STRING(60)` | `-` |  |
 | createdBy | `STRING(60)` | `-` |  |
 | createdOn | `DATE()` | `-` |  |
