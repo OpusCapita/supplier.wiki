@@ -9,8 +9,7 @@ Supplier - organization that provides Products to buyers.
 
 | Name | Type | Attributes | Description |
 |------|:----:|:----------:|------------:|
-| **id** | `STRING(30)` | `PK, NN` | Unique identifier. It is generated based on name field by stripping spaces and invalid special
-    chars and if required, a number is appended for uniqueness, e.g. OpusCapita Software GmbH -> OpuscapitaSoftwareGmbh |
+| **id** | `STRING(30)` | `PK, NN` | Unique identifier. It is generated based on name field by stripping spaces and invalid special chars and if required, a number is appended for uniqueness, e.g. OpusCapita Software GmbH -> OpuscapitaSoftwareGmbh |
 | supplierId | `VIRTUAL()` | `-` | Deprecated. Same as id. |
 | parentId | `STRING(30)` | `-` | supplier id of parent company |
 | hierarchyId | `STRING(900)` | `-` | supplier ids of all parent companies in descending order, seperated by pipe special character |
@@ -18,9 +17,7 @@ Supplier - organization that provides Products to buyers.
 | supplierName | `VIRTUAL()` | `-` | Deprecated. Same as name. |
 | foundedOn | `DATE()` | `-` | Date of establishment |
 | legalForm | `STRING(250)` | `-` | company legal form. E.g. Gmbh, AG for Germany |
-| commercialRegisterNo | `STRING(250)` | `-` | Companies are usually registered officially into a commercial register or trading register.
-    The actual rules differ by country but generally allow to uniquely identify a company and
-    inspect some of the related information in a public register. |
+| commercialRegisterNo | `STRING(250)` | `-` | Companies are usually registered officially into a commercial register or trading register. The actual rules differ by country but generally allow to uniquely identify a company and inspect some of the related information in a public register. |
 | cityOfRegistration | `STRING(250)` | `NN` | A supplier's city of registration |
 | countryOfRegistration | `STRING(250)` | `NN` | A supplier's country of registration as in ISO 3166-1 alpha2 |
 | currencyId | `STRING(3)` | `-` | A supplier's default currency as in ISO 4217 ID of currency |
