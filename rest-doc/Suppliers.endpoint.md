@@ -73,6 +73,7 @@ List of `Supplier` objects.
 | homePage | string | Company homepage url. | true |  |
 | id | string | Internal identifier of tradingPartner (humanReadable, i.e. alphanumeric). Ideally we generate a proposal based on name field by stripping spaces and invalid special chars, if required append a number for uniqueness, e.g. OpusCapita Software GmbH -> opuscapitasoftwaregmbh | true |  |
 | legalForm | string |  | true |  |
+| managed | boolean | Boolean to identify if a supplier account is managed by a user or not. | false |  |
 | name | string | The official name of the company as registered, e.g. OpusCapita Software GmbH | true |  |
 | parentId | string | Parent supplier id of supplier. | false |  |
 | supplierId | string | Deprecated | false |  |
@@ -151,6 +152,7 @@ Object representing a single supplier item.
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
   "currencyId": "EUR",
+  "managed": true,
   "createdOn": "2016-02-19T10:45:26.000Z",
   "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
@@ -181,6 +183,7 @@ Object representing a single supplier item.
 | homePage | string | Company homepage url. | true |  |
 | dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
 | currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
+| managed | boolean | Boolean to identify if a supplier account is managed by a user or not. | false |  |
 | createdOn | string |  | true |  |
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -232,6 +235,7 @@ Object representing a single supplier item.
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
   "currencyId": "EUR",
+  "managed": true,
   "createdOn": "2016-02-19T10:45:26.000Z",
   "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
@@ -262,6 +266,7 @@ Object representing a single supplier item.
 | homePage | string | Company homepage url. | true |  |
 | dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
 | currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
+| managed | boolean | Boolean to identify if a supplier account is managed by a user or not. | false |  |
 | createdOn | string |  | true |  |
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |
@@ -341,6 +346,7 @@ Object representing a single supplier item.
   "homePage": "http://jcatalog.com/",
   "dunsNo": null,
   "currencyId": "EUR",
+  "managed": true,
   "createdOn": "2016-02-19T10:45:26.000Z",
   "changedOn": "2016-02-19T10:45:26.000Z",
   "changedBy": "jcadmin",
@@ -371,6 +377,7 @@ Object representing a single supplier item.
 | homePage | string | Company homepage url. | true |  |
 | dunsNo | string | DUNS stands for 'Data Universal Numbering System'. It is a nine-digit number issued by D&B (Dun & Bradstreet) and assigned to each business location in the D&B database having a unique, separate, and distinct operation to businesses for the purpose of identifying them. | false |  |
 | currencyId | string | A supplier's default currency as in ISO 4217 ID of currency. | false |  |
+| managed | boolean | Boolean to identify if a supplier account is managed by a user or not. | false |  |
 | createdOn | string |  | true |  |
 | changedOn | string |  | true |  |
 | changedBy | string |  | true |  |

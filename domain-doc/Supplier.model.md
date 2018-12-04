@@ -32,6 +32,7 @@ Supplier - organization that provides Products to buyers.
 | noVatReason | `STRING(500)` | `-` | Reason for not having a VATID |
 | rejectionReason | `STRING(2000)` | `-` |  |
 | subEntityCode | `STRING(30)` | `-` | Code used to identify child companies. Should be used if the child companies have the same VATID |
+| managed | `BOOLEAN()` | `DEFAULT(true)` | Boolean used to identify if a supplier account is managed by a user or not. |
 | changedBy | `STRING(60)` | `-` |  |
 | createdBy | `STRING(60)` | `-` |  |
 | createdOn | `DATE()` | `-` |  |
