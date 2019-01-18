@@ -18,8 +18,8 @@ Supplier - organization that provides Products to buyers.
 | foundedOn | `DATE()` | `-` | Date of establishment |
 | legalForm | `STRING(250)` | `-` | company legal form. E.g. Gmbh, AG for Germany |
 | commercialRegisterNo | `STRING(250)` | `-` | Companies are usually registered officially into a commercial register or trading register. The actual rules differ by country but generally allow to uniquely identify a company and inspect some of the related information in a public register. |
-| cityOfRegistration | `STRING(250)` | `NN` | A supplier's city of registration |
-| countryOfRegistration | `STRING(250)` | `NN` | A supplier's country of registration as in ISO 3166-1 alpha2 |
+| cityOfRegistration | `STRING(250)` | `-` | A supplier's city of registration |
+| countryOfRegistration | `STRING(250)` | `-` | A supplier's country of registration as in ISO 3166-1 alpha2 |
 | currencyId | `STRING(3)` | `-` | A supplier's default currency as in ISO 4217 ID of currency |
 | taxIdentificationNo | `STRING(250)` | `-` | A Tax Identification Number or TIN |
 | vatIdentificationNo | `STRING(250)` | `-` | A value added tax identification number or VAT identification number (VATIN) |
