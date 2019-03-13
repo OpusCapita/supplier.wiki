@@ -13,7 +13,7 @@ Supplier bank account.
 | supplierId | `STRING(50)` | `NN` | id of supplier having the bank account |
 | accountNumber | `STRING(35)` | `-` | The International Bank Account Number (IBAN) |
 | bankIdentificationCode | `STRING(15)` | `-` | Bank Identifier Code (BIC) |
-| bankCountryKey | `STRING(2)` | `-` | The bank's country as in ISO 3166-1 alpha2 |
+| bankCountryKey | `STRING(2)` | `-` | Bank Country Key. It specifies the country in which the bank is located, as in ISO 3166-1 alpha2. E.g. DE for Germany. |
 | bankCode | `STRING(12)` | `-` | The bank code is a code assigned by a central bank, a bank supervisory body or a Bankers Association in a country to all its licensed member banks or financial institutions. See https://en.wikipedia.org/wiki/Bank_code |
 | bankName | `STRING(50)` | `-` | Name of bank |
 | bankgiro | `STRING(30)` | `-` | The Bankgiro works with bankgiro number, which is an alias for a bank account. The Bankgiro offers structured remittance information. Creditor will be advised by his bank electronically and can enter the structured information for automatic reconciliation of his ledger. By issuing invoices with a Bankgiro number it is possible to pay the invoices for the payer and possible for the beneficiary to receive all the payments electronically and automatically reconcile the account receivables. See https://www.bankgirot.se/en/services/incoming-payments/bankgiro-number/ |
@@ -23,5 +23,5 @@ Supplier bank account.
 | createdBy | `STRING(60)` | `NN` |  |
 | changedOn | `DATE()` | `NN` |  |
 | changedBy | `STRING(60)` | `NN` |  |
-| extBankControlKey | `STRING(2)` | `-` |  |
+| extBankControlKey | `STRING(2)` | `-` | External bank control key. It is the first two digits of the bank account number (IBAN). |
 
